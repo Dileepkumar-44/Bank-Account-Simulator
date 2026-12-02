@@ -20,4 +20,4 @@ A simple Python-based banking application demonstrating Object-Oriented Programm
 - Multiple account management
 - Interest calculation
 - Database integration for persistent storage
-- Menu-driven user interface
+- Menu-driven user interface  
